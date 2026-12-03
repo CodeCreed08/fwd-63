@@ -21,7 +21,7 @@ function mk(tag, text, cls) {
   btn.type = 'button';
   function paint() {
     const dark = root.dataset.theme === 'dark';
-    btn.textContent = dark ? '\u2600 Light' : '\u263E Dark';
+    btn.textContent = dark ? '\u2600 Light' : '\u2600 Dark';
     btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
   }
   btn.addEventListener('click', () => {

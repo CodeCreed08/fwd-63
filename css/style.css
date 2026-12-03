@@ -2,7 +2,7 @@
    THEME COLORS (light by default, dark via data-theme="dark")
    ========================================================== */
 :root{--ink:#0a3d8f;--blue:#0a3d8f;--muted:#46547a;--bg:#eef1f4;--card:#fff;--field:#e6eaf3;--line:#cfd6df;--bar:#0a3d8f;--green-text:#1d5a37;--amber-text:#6b4a00;color-scheme:light}
-:root[data-theme="dark"]{--ink:#dbe7ff;--blue:#1f56b8;--muted:#a9b6d6;--bg:#0e1424;--card:#171f36;--field:#202a47;--line:#2c3860;--bar:#5b8def;--green-text:#7ad1a0;--amber-text:#f2c14e;color-scheme:dark}
+:root[data-theme="dark"]{--ink:#dbe7ff;--blue:#1f56b8;--muted:#a9b6d6;--bg:#7585ae;--card:#171f36;--field:#202a47;--line:#2c3860;--bar:#5b8def;--green-text:#7ad1a0;--amber-text:#f2c14e;color-scheme:dark}
 
 /* ==========================================================
    BASE / RESET
